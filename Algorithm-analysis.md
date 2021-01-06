@@ -1,0 +1,1 @@
+As a first step, we decided we would look at existing algorithms in detail and compare them.
