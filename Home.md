@@ -1,1 +1,4 @@
 Welcome to the DiplomaThesisStringMatching wiki!
+
+The goal of this thesis is to research string matching algorithms and then use them to analyse texts of patients before and after head injury to see whether we can spot changes in their written language. First we take a look at several algorithms and compare their time complexity, logic behind etc. Later we will look into aphasia and what key language characteristics patients with it share and how we can use them in our thesis. 
+We are going to do multiple tests with Paul West's works - an author who suffered global aphasia in early 2000s. In our thesis we will them summarize our test results.
