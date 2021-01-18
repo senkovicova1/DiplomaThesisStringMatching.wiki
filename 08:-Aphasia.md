@@ -18,7 +18,7 @@ Some types of note and categories into which they belong are listed below, along
  
 This is the most common type of non-fluent aphasia and it is developed after an injury to the frontal lobe of the brain. Patients with this type of aphasia can very often understand speech of others but in their own speech tend to omit certain short words such as articles or conjunctions. They may even omit a number of short words or use just nouns and verbs in their base form to communicate. For example, instead of "I want to eat cake" they might say "Eat cake".
 
-Global aphasia### 
+### Global aphasia
 
 This type is the most severe type as it results from extensive injuries to multiple language areas of the brain. Patients with Global aphasia have great troubles in speaking and understanding others and may not be able to say or comprehend even simple sentences. Some may just keep repeating the same short word or phrase.  
 
