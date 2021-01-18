@@ -1,0 +1,3 @@
+In this section, we will take a look at a slightly different approach to finding patterns in text. Those who already know of finite automata, may find this algorithm quite intuitive, yet rather peculiar. As opposed to previous cases, where we compared pattern to text, here we are going to try to find parts of text that match the pattern. 
+
+Similarly as in KMP algorithm, after we find a we find a mismatch in characters, we shift our pattern a certain way further. This shift is determined by a transition function that we create in preprocessing. What we are trying to do is to simulate a finite automaton that accepts only words that are in the text. 
