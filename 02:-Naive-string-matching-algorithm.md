@@ -1,6 +1,7 @@
 The naive string-matching algorithm is very intuitive. We can imagine this as sliding a template - P - next to our text T and finding where the characters will be the same.
 
 `def naive(T, P):`
+
     `for s in range(len(T) - len(P) + 1):`
         `for i in range(1, len(P)):`
             `if T[s+i] != P[i]:`
