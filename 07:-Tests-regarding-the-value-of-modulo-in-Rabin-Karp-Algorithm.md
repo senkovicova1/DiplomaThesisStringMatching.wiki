@@ -1,1 +1,5 @@
-tes
+The time complexity of the Rabin-Karp algorithm is generally better than that of the naive algorithm, however, when there is only one character used to create the text and the pattern, time complexity can raise up to O((n-m+1)*m).
+ 
+ 
+The another problem may lay with the choice of an adequate value of q. In an article about the choice of q (A note on some interesting test results for the Rabin-Karp string matching algorithm, by Tatiana Jajcayova & Zuzana Majerikova), it was pointed out, that even slightly different values sometimes had a nonnegligible impact on the actual time the algorithm took. 
+They tested this for many different texts from multiple languages, including random generated ones and books and patterns of different lengths, but no correlation was found in the choice of q and the structure of the text and pattern. However, it was clear, that the same q for different texts could mean the time it took to come to a solution for one of them would be a lot slower than the other.
